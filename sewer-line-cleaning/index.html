@@ -39,6 +39,20 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -76,9 +90,9 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <div class="pagehead has-hero"><img alt="" class="hero-bg" decoding="async" fetchpriority="high" height="900" src="/images/hero/sewer-line-cleaning.webp" width="1600"/><div class="wrap"><div><div class="crumb"><a href="/">Home</a> / <a href="/services/">Services</a> / <span>Sewer Line Cleaning</span></div><span class="ribbon alt">24/7 Emergency Line Open</span><h1>Emergency Sewer Line Cleaning in Euless, TX</h1>
 <div class="service-hero-early-call"><a class="btn" href="tel:+18663106010">Call (866) 310-6010</a></div>
 <p class="service-hero-intake">When you call, tell us which drains started backing up and whether this has happened before.</p><p>When toilets, tubs and floor drains all back up together, the main sewer line is stopped. We clear it with a heavy cable or a hydro jet and check the result with a camera, and our 24/7 dispatch can send a plumber the same day when one is available.</p><p>Stop running water and keep people away from any wastewater on the floor while you wait.</p><div class="chips"><span class="chip">Main-line clearing</span><span class="chip">Cable and jetting</span><span class="chip">Camera verified</span><span class="chip">24/7 dispatch</span></div></div>
-<div class="herocall"><div class="lbl">24/7 dispatch</div><div class="num">(866) 310-6010</div><a class="btn" href="tel:+18663106010">Call Now</a></div></div></div><section class="sec"><div class="wrap twocol"><article><span class="kick">Urgent</span><h2>Main sewer line backup: acting in the first hour</h2><p>A main line blockage floods the lowest fixture first, which is usually a bathtub, a shower or a floor drain. Wastewater is unsanitary, so avoid contact and keep pets and children out of the area.</p><p>Shut off the washing machine and stop flushing, then call. Tell the dispatcher where the water is coming up and whether you can find a cleanout, because those details help the plumber bring the right tool.</p><div class="callout urgent"><h3>Quick checklist</h3><p>Stop all water use, find the cleanout cap and clear the path, protect electronics and rugs, and take a few photos of the affected areas for your records.</p></div>
+<div class="herocall"><div class="lbl">24/7 dispatch</div><div class="num">(866) 310-6010</div><a class="btn" href="tel:+18663106010">Call Now</a></div></div></div><section class="sec"><div class="wrap twocol"><article><span class="kick">Urgent</span><h2>Main sewer line backup: acting in the first hour</h2><p>A main line blockage floods the lowest fixture first, which is usually a bathtub, a shower or a floor drain. Wastewater is unsanitary, so avoid contact and keep pets and children out of the area.</p><p>Shut off the washing machine and stop flushing, then call. Tell the dispatcher where the water is coming up and whether you can find a cleanout, because those details help the plumber bring the right tool.</p><div class="callout urgent" data-dispatch-edge="end"><h3>Quick checklist</h3><p>Stop all water use, find the cleanout cap and clear the path, protect electronics and rugs, and take a few photos of the affected areas for your records.</p></div>
 
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Is the sewer backing up again?</strong><p class="body-dispatch-text">Tell us where it comes up and how recently the line was cleared.</p></div><a class="body-dispatch-call" href="tel:+18663106010">Call (866) 310-6010</a></section>
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service" data-dispatch-tighten><div class="body-dispatch-copy"><strong class="body-dispatch-label">Is the sewer backing up again?</strong><p class="body-dispatch-text">Tell us where it comes up and how recently the line was cleared.</p></div><a class="body-dispatch-call" href="tel:+18663106010">Call (866) 310-6010</a></section>
 <section class="leadsmart-intake" id="leadsmart-intake-s0" aria-labelledby="leadsmart-intake-s0-title">
 <h2 id="leadsmart-intake-s0-title">Emergency sewer backups, odors and roots</h2>
 <p>For an emergency sewer backup, tell us whether sewage comes up through a basement drain, bathtub or shower, and whether using another fixture sets it off. Say if there is a sewer odor without standing water. For repeat clogs, mention whether a prior camera visit found roots and whether you are calling about root removal or another inspection.</p>
