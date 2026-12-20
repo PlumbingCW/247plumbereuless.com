@@ -30,6 +30,15 @@
 <style id="service-hero-intake-layout">
 p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -68,6 +77,8 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <div class="service-hero-early-call"><a class="btn" href="tel:+18663106010">Call (866) 310-6010</a></div>
 <p class="service-hero-intake">When you call, tell us what changed: no hot water, a leak, an error code or uneven temperature.</p><p>A cold shower is an annoyance, but a leaking tank is an emergency. Our 24/7 dispatch line sends a plumber to diagnose gas and electric tank water heaters across Euless, including nights and weekends, when a plumber is available.</p><p>If you see water pooling around the tank, shut the cold-water supply valve above the heater and call. If the tank is hot and leaking, keep people away from it.</p><div class="chips"><span class="chip">No hot water</span><span class="chip">Leaking tanks</span><span class="chip">Gas and electric</span><span class="chip">24/7 dispatch</span></div></div>
 <div class="herocall"><div class="lbl">24/7 dispatch</div><div class="num">(866) 310-6010</div><a class="btn" href="tel:+18663106010">Call Now</a></div></div></div><section class="sec"><div class="wrap twocol"><article><span class="kick">Diagnose</span><h2>No hot water: the usual causes</h2><p>On a gas heater, a pilot that will not stay lit often points to a worn thermocouple or a dirty burner. On an electric unit, a tripped breaker, a failed upper thermostat or a burned-out heating element are the usual suspects.</p><p>Lukewarm water can mean a failed lower element or a heavy layer of sediment at the bottom of the tank, which insulates the water from the burner or element. A plumber checks the power or gas supply first, then tests the controls before recommending a part.</p><div class="boxgrid"><div class="sign"><h3>No heat at all</h3><p>Check the breaker or gas valve, then look for a tripped limit switch.</p></div><div class="sign"><h3>Water runs out fast</h3><p>A failed element or heavy sediment shrinks the usable hot water.</p></div><div class="sign"><h3>Rumbling or popping</h3><p>Sediment baked on the tank floor boils and bangs as the burner fires.</p></div><div class="sign"><h3>Rusty hot water only</h3><p>Rust in hot water alone points to a corroding tank interior.</p></div></div>
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Has the hot water stopped?</strong><p class="body-dispatch-text">Tell us if the heater leaks, gives an error or only runs cold at certain taps.</p></div><a class="body-dispatch-call" href="tel:+18663106010">Call (866) 310-6010</a></section>
 <section class="leadsmart-intake" id="leadsmart-intake-h0" aria-labelledby="leadsmart-intake-h0-title">
 <h2 id="leadsmart-intake-h0-title">Tank water heater symptoms and serviceable parts</h2>
 <p>For gas, electric or hybrid water heater repair, note whether hot water runs out, smells like sulfur, or leaks from the top or bottom of the tank. Say if a pilot light will not stay lit or the tank makes popping or banging noises. For maintenance, ask about flushing to remove sediment. A repair may involve a thermostat, electric element, anode rod, drain or relief valve, gas valve or expansion tank; the plumber needs to check the heater and its setup first.</p>
